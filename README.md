@@ -11,8 +11,13 @@
 Engineer) в американському healthtech. Задум, рамки демо й правила якості мої: що демо робить і чого ні, лише дослівні
 тексти, кожна відповідь із цитатою, закон важливіший за бриф. Код, дані (атрибути, правила, 44 вимоги), прочитання
 правил, документи й перевірки зробили агенти Claude Code; я ставив їм завдання, обирав із запропонованих варіантів і
-вирішував, що публікувати. Регуляторний фахівець правил не перевіряв. Докладно: [чесний лог](docs/BUILD_LOG.md),
-розділ 6.
+вирішував, що публікувати. Регуляторний фахівець правил не перевіряв.
+
+*In English.* A portfolio demo by Andrii Yevenko, an emergency physician with 7 years as a physician analyst in US
+healthtech. The idea, the scope and the quality rules are his: verbatim legal texts only, a citation behind every
+answer, the law over the brief. The code, the data, the readings of the rules, the documentation and the checks were
+done by Claude Code agents; he set their tasks, chose between the options they proposed and decided what to publish.
+No regulatory specialist has reviewed the rules.
 
 **Живе демо:** <https://ytsuhen.github.io/MedRegNav/> — статична сторінка, рушій працює в браузері, нічого нікуди не
 надсилається. Публікує її workflow [`pages.yml`](.github/workflows/pages.yml) після кожного push у `main`.
